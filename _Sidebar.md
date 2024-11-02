@@ -1,2 +1,2 @@
-1. [Changes](changelog/readme.md)
-1. [Decisions](decisions.md)
+1. [Changes](changelog/)
+1. [Decisions](decisions/)
